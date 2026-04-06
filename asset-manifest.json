@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/food-app/static/css/main.9b24acde.css",
+    "main.js": "/food-app/static/js/main.a4e5194d.js",
+    "index.html": "/food-app/index.html",
+    "main.9b24acde.css.map": "/food-app/static/css/main.9b24acde.css.map",
+    "main.a4e5194d.js.map": "/food-app/static/js/main.a4e5194d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9b24acde.css",
+    "static/js/main.a4e5194d.js"
+  ]
+}
